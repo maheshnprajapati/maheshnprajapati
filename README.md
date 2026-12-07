@@ -60,6 +60,7 @@ I build scalable mobile products across airline, e-commerce, telematics, Bluetoo
 
 ## Find me
 
+- **CV:** [Download my CV](Mahesh-Prajapati-CV.pdf) *(mobile number removed)*
 - **Email:** [maheshnprajapati@gmail.com](mailto:maheshnprajapati@gmail.com)
 - **LinkedIn:** [linkedin.com/in/maheshnprajapati](https://linkedin.com/in/maheshnprajapati)
 - **GitHub:** [github.com/maheshnprajapati](https://github.com/maheshnprajapati)
